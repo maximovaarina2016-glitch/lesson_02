@@ -13,4 +13,5 @@ try:
     season = int(input("Введите номер месяца (1-12): "))
     print (month_to_season(season))
 except ValueError:
+    
     print("Введите целое число от 1 до 12")
