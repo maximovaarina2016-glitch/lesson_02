@@ -9,7 +9,6 @@ def month_to_season(season):
         return "Осень"
     else:
         return "Неверный номер месяца"
-
 try:
     season = int(input("Введите номер месяца (1-12): "))
     print (month_to_season(season))
